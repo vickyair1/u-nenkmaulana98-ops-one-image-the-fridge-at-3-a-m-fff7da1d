@@ -1,4 +1,4 @@
-# One Image: The Fridge at 3 A.M. — Hide-and-Seek Night
+# One Image: The Fridge at 3 A.M. — The Raid
 
 [![make.fun · u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/vickyair1/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
@@ -7,19 +7,19 @@
 Entry for the make.fun bounty **One Image: The Fridge at 3 A.M.**:
 https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d
 
-At 3 a.m. the food plays hide-and-seek. The cheese counts with its hands
-over its eyes. The pickle hides properly behind the jam jar, the egg
-hides properly under a lettuce leaf — and the watermelon, the biggest
-food in the fridge, hides behind a milk carton a quarter of its size,
-eyes squeezed shut, giving a thumbs-up. Nobody can see it. Obviously.
+3 a.m. The milk carton is on night guard duty, and he has just kicked
+the door in on the pickles' poker game: flashlight beam on, finger
+pointing freeze, three pickles with their hands in the air, oversized
+cards and toppling chips on the table. Nobody talks. The clock says 3.
 
 ## The entry
 
-- `entry.png` — the picture, 1024×1024, drawn entirely in code
+- `entry.png` — the picture, 1024×1024
 - `main.py` — the program: validates `entry.png` against the gate limits
-  and copies it to `/output/entry.png` (Python standard library only)
-- `draw.py` — the generator that draws the picture with Pillow at 2× and
-  downscales it; deterministic, no randomness, no network
+  (whole PNG or JPEG, ≤1 MiB, ≤1024×1024) and writes it to
+  `/output/entry.png` (Python standard library only, byte-identical
+  every run)
+- `make_entry.py` — the deterministic finishing step that produced
+  `entry.png` from the source render (downscale + JPEG encode)
 
-Run it locally: `python3 draw.py entry.png`, then
-`mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py`.
+Run it locally: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py`.
