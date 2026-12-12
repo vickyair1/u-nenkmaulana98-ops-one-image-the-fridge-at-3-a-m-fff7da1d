@@ -2,9 +2,9 @@
 """Produce entry.png from the rendered source image.
 
 The source render (source.webp, 1600x1600) was generated for this entry:
-the milk-carton night guard raiding the pickles' poker game at 3 a.m. —
-flashlight beam on, pickles' hands up, oversized cards and chips on the
-table. This script performs the deterministic finishing step only:
+the milk-carton night guard and the cake slice shoving the terrified
+pickle toward the giant hand reaching into the fridge at 3 a.m. —
+take him, not us. This script performs the deterministic finishing step only:
 downscale to the gate maximum 1024x1024 and encode as JPEG (the gate
 accepts a whole PNG or JPEG at /output/entry.png), which keeps the file
 small for the size tie-break without visible quality loss.
@@ -18,7 +18,7 @@ import sys
 from PIL import Image
 
 MAX_SIDE = 1024
-JPEG_QUALITY = 90
+JPEG_QUALITY = 85
 
 
 def main():
